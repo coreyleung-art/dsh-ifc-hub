@@ -1,0 +1,6 @@
+# IFC Hub bundle patch.
+# Host-only read-only IFC reviewer; consumes designHub for report artifacts.
+- insert:
+    - id: ifc-hub
+      name: 'dsh-ifc-hub'
+      config: {}
